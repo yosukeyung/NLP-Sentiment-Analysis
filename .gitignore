@@ -1,0 +1,8 @@
+.env
+model_new
+model_sample
+Reviews.csv
+train_new.ipynb
+train_sample.ipynb
+checkpoint-10000.zip
+Reviews.zip
